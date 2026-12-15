@@ -1,0 +1,65 @@
+#EXTM3U
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",JAM'N 94.5 - Boston
+https://stream.revma.ihrhls.com/zc1089
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",HOT 97 - New York
+https://playerservices.streamtheworld.com/api/livestream-redirect/WQHTFMAAC_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Power 105.1 - New York
+https://stream.revma.ihrhls.com/zc1481
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Power 99 (98.9) - Philadelphia
+https://stream.revma.ihrhls.com/zc2009
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",WPGC 95.5 - Washington DC
+http://live.amperwave.net/direct/audacy-wpgcfmaac-imc
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Power 106 (105.9) - Los Angeles
+https://playerservices.streamtheworld.com/api/livestream-redirect/KPWRAAC_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",106.1 KMEL - San Francisco
+https://stream.revma.ihrhls.com/zc293
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",V-103 (103.3) - Atlanta
+http://live.amperwave.net/direct/audacy-wveefmaac-imc
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",HOT 107.9 - Atlanta
+https://playerservices.streamtheworld.com/api/livestream-redirect/WHTAFMAAC.aac
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",107.5 WGCI - Chicago
+https://stream.revma.ihrhls.com/zc841
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",97.9 WJLB - Detroit
+https://stream.revma.ihrhls.com/zc1141
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",97.9 The Box - Houston
+https://playerservices.streamtheworld.com/api/livestream-redirect/KBXXFMAAC.aac
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",K104 (104.5) - Dallas
+https://ais-sa1.streamon.fm/7285_64k.aac/playlist.m3u8
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",99 JAMZ (99.1) - Miami
+https://cmg.streamguys1.com/mia991/mia991-encoder.aac/playlist.m3u8?aw_0_1st.playerId=cmg_iheart
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",93.5 KDAY - Los Angeles
+https://playerservices.streamtheworld.com/api/livestream-redirect/KDAYFMAAC_SC
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",HOT 93.5 Old School - El Paso
+https://stream.revma.ihrhls.com/zc6841
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",Super Throwback Party Radio
+http://hestia.cdnstream.com/1543_128?cb=618512.mp3
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",Planet HipHop
+http://listen.mrg.fm:8100/stream
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",Gangstaville Radio
+http://stream.radio.co/s1cffd7347/listen
+#EXTINF:-1 group-title="R&B & Soul",107.5 WBLS - New York
+https://playerservices.streamtheworld.com/api/livestream-redirect/WBLSFMAAC.aac
+#EXTINF:-1 group-title="R&B & Soul",105.3 WDAS - Philadelphia
+https://stream.revma.ihrhls.com/zc1993
+#EXTINF:-1 group-title="R&B & Soul",96.3 WHUR - Washington DC
+https://whur.streamon.fm/WHUR-48k.aac
+#EXTINF:-1 group-title="R&B & Soul",V103 (102.7) - Chicago
+https://stream.revma.ihrhls.com/zc865
+#EXTINF:-1 group-title="R&B & Soul",181.FM True R&B
+http://listen.181fm.com/181-rnb_128k.mp3
+#EXTINF:-1 group-title="R&B & Soul",Urban Radio - Smooth R&B
+http://hydra.cdnstream.com/1541_128
+#EXTINF:-1 group-title="R&B & Soul",R&B Jams
+https://stream.revma.ihrhls.com/zc4433
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",100 Hip Hop and RNB FM
+https://ice64.securenetsystems.net/LFTM
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",181.FM The Beat
+http://listen.livestreamingservice.com/181-beat_64k.aac
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",GotRadio Hip Hop Stop
+http://pureplay.cdnstream1.com/6041_128.mp3
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",Urban Radio - Hip Hop & R&B
+http://hydra.cdnstream.com/1536_128
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",2000 FM - RnB & Hip-Hop
+http://bigrradio.cdnstream1.com/5105_128
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",Hip Hop Workout Radio
+https://stream.revma.ihrhls.com/zc7785
