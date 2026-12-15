@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="Sports Radio",93.7 WEEI Boston
+https://live.amperwave.net/direct/audacy-weeifmaac-imc
+#EXTINF:-1 group-title="Sports Radio",1440 WVEI Worcester
+https://live.amperwave.net/direct/audacy-wveiamaac-imc
+#EXTINF:-1 group-title="Sports Radio",98.5 The Sports Hub
+https://playerservices.streamtheworld.com/api/livestream-redirect/WBZFMAAC.aac
