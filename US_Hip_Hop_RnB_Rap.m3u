@@ -63,3 +63,53 @@ http://hydra.cdnstream.com/1536_128
 http://bigrradio.cdnstream1.com/5105_128
 #EXTINF:-1 group-title="Hip-Hop & R&B - Online",Hip Hop Workout Radio
 https://stream.revma.ihrhls.com/zc7785
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",93.9 WKYS - Washington DC
+https://playerservices.streamtheworld.com/api/livestream-redirect/WKYSFMAAC_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",92Q Jams - Baltimore
+https://playerservices.streamtheworld.com/api/livestream-redirect/WERQFM_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Streetz 94.5 - Atlanta
+http://104.6.216.93:8000/Streetz
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",K97.5 - Raleigh Durham
+https://playerservices.streamtheworld.com/api/livestream-redirect/WQOKFMAAC_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Power 98 - Charlotte
+https://playerservices.streamtheworld.com/api/livestream-redirect/WPEGFMAACHI_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",101.1 The Beat - Nashville
+http://stream.revma.ihrhls.com/zc2153/hls.m3u8
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",97.9 The Beat - Dallas
+https://playerservices.streamtheworld.com/api/livestream-redirect/KBFBFMAAC_SC
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",Hot Radio Maine - Portland
+https://ice9.securenetsystems.net/WHTP
+#EXTINF:-1 group-title="Hip-Hop & Rap - Live FM",KMOJ - Minneapolis
+https://kmojfm.streamguys1.com/live
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",94.7 The Block - New York
+https://live.amperwave.net/direct/audacy-wxbkfmaac-imc
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",105.1 The Bounce - Detroit
+https://playerservices.streamtheworld.com/api/livestream-redirect/WMGCFMAAC.aac
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",181.FM Old School Hip-Hop & R&B
+http://listen.181fm.com/181-oldschool_128k.mp3
+#EXTINF:-1 group-title="Classic Hip-Hop & Throwbacks",Throwback 93.3
+https://stream.revma.ihrhls.com/zc7346
+#EXTINF:-1 group-title="R&B & Soul",Radio Free 102.3 KJLH - Los Angeles
+https://live.amperwave.net/manifest/kjlh-kjlhfmaac-hlsc2.m3u8
+#EXTINF:-1 group-title="R&B & Soul",105.9 Kiss FM - Detroit
+https://playerservices.streamtheworld.com/api/livestream-redirect/WDMKFMAAC_SC
+#EXTINF:-1 group-title="R&B & Soul",Majic 107.5 - Atlanta
+https://playerservices.streamtheworld.com/api/livestream-redirect/WAMJFMAAC_SC
+#EXTINF:-1 group-title="R&B & Soul",181.FM Classic R&B
+http://listen.181fm.com/181-classicrnb_128k.mp3
+#EXTINF:-1 group-title="R&B & Soul",181.FM Soul
+http://listen.181fm.com/181-soul_128k.mp3
+#EXTINF:-1 group-title="R&B & Soul",181.FM 80s R&B
+http://listen.181fm.com/181-80srnb_128k.mp3
+#EXTINF:-1 group-title="R&B & Soul",181.FM 80s Lite R&B
+http://listen.181fm.com/181-80sliternb_128k.mp3
+#EXTINF:-1 group-title="R&B & Soul",SomaFM Seven Inch Soul
+https://ice5.somafm.com/7soul-128-aac
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",FUBU Radio
+https://streaming.radio.co/s9a5207ec7/listen
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",Sensimedia Hip-Hop Radio
+https://sensihiphop.radioca.st/stream
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",181.FM The Box
+http://listen.181fm.com/181-thebox_128k.mp3
+#EXTINF:-1 group-title="Hip-Hop & R&B - Online",SomaFM Fluid - Instrumental Hip-Hop & Future Soul
+https://ice5.somafm.com/fluid-128-mp3
